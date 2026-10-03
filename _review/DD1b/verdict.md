@@ -1,11 +1,17 @@
-FAIL: a11y.md missing (web-visible item must have _review/DD1b/a11y.md with first line "A11Y: PASS")
+FAIL: a11y.md first line is "A11Y: FAIL — 35 violations"; the reviewer rule makes that a FAIL regardless of cause
 phase: live
-traffic: low (checkout paused per brief; no HELM blast radius line read, taken from brief)
+traffic: low (project CLAUDE.md has no HELM blast-radius line; low taken from the caller and brief.md; dayindayin.dk DNS not pointed)
 revert: yes (git revert + Vercel redeploy)
-externals: no
-Verified: diff 0c3f0a4..HEAD matches the brief on all five points. Monument slug and title are in place, mariann is retitled with the "Min far, kejseren" mention, the tufted face is now No title / no-title-tufted-face, vase-on-stool is restored verbatim and its redirect dropped, and the 301s are added in next.config.ts. Tufted art prints untouched. Scope not expanded.
-Verified: gate.txt has a green next build (no error/fail matches). Commit 890f303 "[DD1b] proof" exists. brief.md has Existing material, Deliver-in, Risk and Mandate. curl.txt shows 308s for collage-bw, cut-out-face and tufting-on-embroidered-background, and 200 for vase-on-stool, locally.
-Live (pre-deploy, as stated): /works/monument is 404 now and the vase-on-stool redirect is still live, so the live DoD check cannot be done until the post-run ff-merge deploys.
-Blocking: the 390 and 1280 screenshots exist, but a11y.md is absent from _review/DD1b/, which is a hard FAIL under the readability rule. In the 390 Mariann shot the cookie banner overlays the body copy. That is a pre-existing site banner and not a DD1b defect, but a11y QA must cover it. The "MORE EMBROIDERY" cards also render blank in the full-page capture, probably lazy images, and need a look.
-Fix: run helm-visual-qa step 5 to produce a11y.md, then re-review. No content changes are needed.
-Quality 8/10: the data and redirect work is correct and minimal. It is held back only by the missing readability proof and the unverifiable live check.
+externals: no (copy, slugs and 301s only)
+
+Round 2. Verified: gate.txt tail is green (build output, route table); HEAD 30ad2ac exists; the diff since 890f303 touches only a11y.md, gate.txt and the availLabel colour (#3F6B50 confirmed in app/works/[slug]/page.module.css:134). The DoD content is met locally: qa.md and curl.txt show 308s for collage-bw, cut-out-face and tufting-on-embroidered-background, and vase-on-stool returns 200. I viewed the Mariann 390 and Monument 1280 screenshots: titles and copy are correct, no invented facts, scope is inside the brief. Live: https://dayindayin-site.vercel.app/works/monument returns 404 and works/vase-on-stool returns 308. This is the pre-deploy baseline, which qa.md labels pending, so it is not a defect, but nothing live is proven yet.
+
+Precedent ruling: it does not apply here, for two reasons.
+1. The reviewer rule is explicit: "A11Y: FAIL -> your verdict is FAIL, whatever else passed". Nothing in it exempts pre-existing or sitewide causes. The DD1 PASS overrode that rule on the reviewer's own judgment. The constitution's definition of done does not authorise the override either. That is a precedent of a mistake, not a rule. (_review/DD1/a11y.md is not in this worktree. I only read DD1's reasoning from its verdict.)
+2. a11y.md was not re-run after the availLabel fix. It still reads FAIL. A runner note saying "fixed after this run" is a claim, not a re-measurement.
+
+Also seen at 390: the cookie banner sits over the title and body copy in the captures, and the "More embroidery" tiles render blank in both viewports, probably lazy-load in a full-page capture. Neither is blocking alone, but they are not clean proof. The 11px text and sub-44px tap targets are real legibility debt.
+
+To clear this, either (a) re-run the a11y pass so a11y.md reads PASS, which for the pre-existing sitewide items means a separate fix item first, or (b) Sebastian or HELM amends the rule to allow a baseline-diff exemption such as "no new violations vs main". I cannot grant (b) myself. Recommendation: (b), plus a sitewide a11y item, since blocking every copy item on the shared chrome is not useful. Until then the verdict is FAIL.
+
+Quality 7/10: the content work is correct and faithful to Stine's answers, but the a11y gate is open and there is no live proof yet.
