@@ -1,0 +1,33 @@
+# Merged build (commit a819dd4), next start on localhost:3917, 2026-11-30 22:59:11
+## Redirects (DD1b)
+/works/collage-bw -> 308 http://localhost:3917/works/monument
+/works/cut-out-face -> 308 http://localhost:3917/works/no-title-tufted-face
+/works/tufting-on-embroidered-background -> 308 http://localhost:3917/works/no-title-tufted-face
+/works/vase-on-stool -> 200 
+## Pages: status + key strings
+/works/monument 200
+   Monument                                      30
+   embroidery/collage-bw                         9
+/works/mariann 200
+   I drømmevæverens værksted                  28
+   Min far, kejseren                             11
+/works/no-title-tufted-face 200
+   No title                                      20
+/works/vase-on-stool 200
+   Vase on Stool                                 26
+   photography/vase-on-stool                     8
+## DD3 fixes from main kept (string counts in page HTML)
+/works/38-homes 200
+   38-homes/part-01                              5
+   38-homes/part-15                              1
+   All 15 parts are shown here                   11
+   Only some of the parts                        0
+/works/red-and-green-moss 200
+   red-and-green-moss/more-1                     1
+   red-and-green-moss/more-2                     1
+/works/laundry-bags 200
+   laundry-bags/finished-1                       5
+   laundry-bags/finished-4                       1
+   No finished photograph yet                    0
+/works/cat-doll 200
+   cat-doll/finished-1                           5
