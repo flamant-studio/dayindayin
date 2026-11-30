@@ -1,7 +1,7 @@
 import { readFileSync } from 'fs'
 const domain = 'dayindayin.myshopify.com'
 const clientId = '2e4910e46f5e7ccce75e8c86ba05a014'
-const envContent = readFileSync('/Users/flamant-mini/Documents/FLAMANT/dayindayin-site/.env.local', 'utf8')
+const envContent = readFileSync('/Users/flamant-mini/Projects/FLAMANT/dayindayin-site/.env.local', 'utf8')
 const clientSecret = envContent.match(/SHOPIFY_CLIENT_SECRET=(.+)/)?.[1]?.trim()
 const GELATO_KEY = envContent.match(/GELATO_API_KEY=(.+)/)?.[1]?.trim()
 const STORE = '51ee1b39-75e6-4c19-af02-cfd7cb771a4a'

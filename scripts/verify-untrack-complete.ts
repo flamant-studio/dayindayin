@@ -1,7 +1,7 @@
 import { readFileSync } from 'fs'
 const domain = 'dayindayin.myshopify.com'
 const clientId = '2e4910e46f5e7ccce75e8c86ba05a014'
-const envContent = readFileSync('/Users/flamant-mini/Documents/FLAMANT/dayindayin-site/.env.local', 'utf8')
+const envContent = readFileSync('/Users/flamant-mini/Projects/FLAMANT/dayindayin-site/.env.local', 'utf8')
 const clientSecret = envContent.match(/SHOPIFY_CLIENT_SECRET=(.+)/)?.[1]?.trim()
 async function getToken() {
   const res = await fetch(`https://${domain}/admin/oauth/access_token`, {

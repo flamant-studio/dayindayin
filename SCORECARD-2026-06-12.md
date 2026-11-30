@@ -64,7 +64,7 @@ Products without images are filtered out of the shop by `p.firstImage` check —
 
 ```bash
 # Publish all remaining synced products
-cd /Users/flamant-mini/Documents/FLAMANT/dayindayin-site
+cd /Users/flamant-mini/Projects/FLAMANT/dayindayin-site
 npx tsx scripts/publish-gelato-to-shopify.ts
 ```
 

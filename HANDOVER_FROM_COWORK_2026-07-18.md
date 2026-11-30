@@ -164,7 +164,7 @@ Full-bleed colour photos (paintings, photographs of physical works) and isolated
 - Should Publish Images? is always "Yes"
 
 **CSV templates are at:**
-`/Users/flamant-mini/Documents/FLAMANT/dayindayin-site/DayInDayIn Images/`
+`/Users/flamant-mini/Projects/FLAMANT/dayindayin-site/DayInDayIn Images/`
 
 There are 17 template CSVs, one per product type:
 - `gelato_mug_export.csv` — UID: `mug_product_msz_11-oz_mmat_ceramic-white_cl_4-0`

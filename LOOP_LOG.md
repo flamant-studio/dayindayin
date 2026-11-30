@@ -9,7 +9,7 @@
 
 ## PROCESS RULES (agreed 2026-06-21)
 - Do NOT mark any task done unless there is a Playwright screenshot at 390px mobile + 1280px desktop proving it
-- Screenshots go in `/Users/flamant-mini/Documents/FLAMANT/dayindayin-site/screenshots/[task-id]/`
+- Screenshots go in `/Users/flamant-mini/Projects/FLAMANT/dayindayin-site/screenshots/[task-id]/`
 - Sebastian confirms visually before task is closed — not the machine
 - Work one page top to bottom, confirm, then move to next page
 - Design system tokens must be respected across ALL pages — no ad-hoc per-page fixes

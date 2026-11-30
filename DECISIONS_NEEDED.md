@@ -14,7 +14,7 @@ Why it blocks: Gelato CSV import is Sebastian's step; sources ~127 dpi at A4; Po
 ## D3 — RESOLVED 2026-10-04 13:0x (Sebastian: "OK, all 4") — DD2: do the 4 upscaled test crops look print-worthy?
 Approved: blue-flower, dead-flowers, red-green-moss, taped-objects. Full 6000×4000 upscales made by DD5 (2026-10-26); nothing further to decide.
 
-## D-DD2 — one action left (updated by DD5 2026-10-26): upload the Gelato CSV
+## D-DD2 ✅ RESOLVED 2026-10-26 18:21 (Gelato import done, DD2 PASS; tagged in staleness pass 2026-10-30) — one action left (updated by DD5 2026-10-26): upload the Gelato CSV
 The 4 full upscales are committed over the same-named files (the CSV URLs already point at them) and ship with main; CSV validated against the live template. Your step: Gelato UI → import `DayInDayIn Images/gelato_dd2_new_art_prints_export.csv`. Steps with "you should see": `_review/DD5/IMPORT.md`.
 
 ## D4 ✅ ANSWERED 2026-10-26 18:14 (Sebastian: "yes, these all go") — DD5: archive 6 live Shopify products (yes/no)?

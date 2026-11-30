@@ -1,5 +1,5 @@
 # Handover — resolve the dayindayin / dayindayin-site duplicate
-*From: Cowork (portfolio audit session), 2026-08-14 · To: Claude Code, run from `~/Documents/FLAMANT/dayindayin-site`*
+*From: Cowork (portfolio audit session), 2026-08-14 · To: Claude Code, run from `~/Projects/FLAMANT/dayindayin-site`*
 
 ## What happened
 
@@ -27,9 +27,9 @@ Nothing unique exists in `dayindayin/`. Every byte is either in this repo or on 
 Confirm the ancestry check still passes before removing anything (cheap, and it's the one thing standing between "safe delete" and "lost work"):
 
 ```bash
-cd ~/Documents/FLAMANT/dayindayin-site
-DD=$(git -C ~/Documents/FLAMANT/dayindayin rev-parse HEAD)
-git -C ~/Documents/FLAMANT/dayindayin status --porcelain          # must print nothing
+cd ~/Projects/FLAMANT/dayindayin-site
+DD=$(git -C ~/Projects/FLAMANT/dayindayin rev-parse HEAD)
+git -C ~/Projects/FLAMANT/dayindayin status --porcelain          # must print nothing
 git merge-base --is-ancestor "$DD" HEAD && echo "SAFE TO DELETE"
 ```
 
@@ -50,14 +50,14 @@ Read each one and sort into: **commit** (reusable tooling or real assets — mos
 Three agent worktrees under `.claude/worktrees/` are all marked `prunable`, all parked on the same old commit `056cf7c`:
 
 ```bash
-cd ~/Documents/FLAMANT/dayindayin-site && git worktree prune -v && git worktree list
+cd ~/Projects/FLAMANT/dayindayin-site && git worktree prune -v && git worktree list
 ```
 
 Success = only the main worktree remains in the list. Then delete the three now-orphaned `worktree-agent-*` branches if they hold nothing (`git branch -D` after confirming each is merged or empty).
 
 ### 4. Update the docs so the auditor stops flagging it
-- `~/Documents/FLAMANT/CLAUDE.md` — remove the `dayindayin/ ← sister repo of dayindayin-site` line from the folder tree, and drop "sister repo" from the dayindayin-site PROJECTS entry.
-- `~/Documents/FLAMANT/dayindayin-site/LOG.md` — one dated entry recording the deletion and what was committed.
+- `~/Projects/FLAMANT/CLAUDE.md` — remove the `dayindayin/ ← sister repo of dayindayin-site` line from the folder tree, and drop "sister repo" from the dayindayin-site PROJECTS entry.
+- `~/Projects/FLAMANT/dayindayin-site/LOG.md` — one dated entry recording the deletion and what was committed.
 
 ## Notes / decisions taken
 
