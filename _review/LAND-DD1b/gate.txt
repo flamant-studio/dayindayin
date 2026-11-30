@@ -1,0 +1,71 @@
+# gate: npx tsc --noEmit && npx next build (same gate as _review/DD1b/gate.txt; project CLAUDE.md has no explicit gate line) — merged tree, 2026-11-30 22:58:46
+TSC_OK
+▲ Next.js 16.2.4 (Turbopack)
+- Environments: .env.local
+
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+✓ Compiled successfully in 1863ms
+  Running TypeScript ...
+  Finished TypeScript in 1917ms ...
+  Collecting page data using 9 workers ...
+  Generating static pages using 9 workers (0/126) ...
+  Generating static pages using 9 workers (31/126) 
+  Generating static pages using 9 workers (62/126) 
+  Generating static pages using 9 workers (94/126) 
+✓ Generating static pages using 9 workers (126/126) in 1984ms
+  Finalizing page optimization ...
+
+Route (app)                     Revalidate  Expire
+┌ ○ /                                   1m      1y
+├ ○ /_not-found
+├ ○ /about
+├ ƒ /api/cart
+├ ƒ /api/contact
+├ ƒ /api/newsletter
+├ ƒ /api/notify
+├ ƒ /api/nudge
+├ ƒ /api/products
+├ ƒ /api/track
+├ ○ /apple-icon.png
+├ ○ /cart
+├ ○ /collections                        5m      1y
+├ ○ /commissions
+├ ○ /contact
+├ ƒ /fine-art
+├ ○ /icon.png
+├ ○ /icon.svg
+├ ○ /legal
+├ ○ /legal/copyright
+├ ○ /legal/privacy
+├ ○ /manifest.webmanifest
+├ ○ /motifs                             5m      1y
+├ ○ /opengraph-image
+├ ○ /order-confirmed
+├ ○ /practical
+├ ○ /preview-a                          5m      1y
+├ ○ /preview-b                          5m      1y
+├ ○ /preview-c                          5m      1y
+├ ○ /robots.txt
+├ ○ /saved
+├ ƒ /search
+├ ƒ /shop
+├ ƒ /shop/[handle]
+├ ƒ /shop/-/opengraph-image
+├ ƒ /shop/collections/[handle]
+├ ○ /sitemap.xml                        1h      1y
+├ ● /works/[slug]                       5m      1y
+│ ├ /works/purple-sun                   5m      1y
+│ ├ /works/candy-1                      5m      1y
+│ ├ /works/candy-2                      5m      1y
+│ └ [+90 more paths]
+└ ƒ /works/-/opengraph-image
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+
+BUILD_EXIT=0

@@ -1,0 +1,12 @@
+PASS (outcome achieved by a different route than the DoD specified)
+phase: live (dayindayin-site.vercel.app)
+traffic: low (project CLAUDE.md has no HELM blast radius line; dayindayin.dk not pointed — same judgement as DD1b's verdict)
+revert: yes (git revert of merge a819dd4 + Vercel auto-redeploy)
+externals: no (title/slug copy + permanent redirects; no money, messages, DNS or deletes)
+Route: the DoD asks for proof "from main"; the runner cannot push, so the proof is merge commit a819dd4 built and served with `next start` on localhost. Post-run fast-forwards it to main and Vercel deploys it. Live pages have not been checked yet; re-curl them after the deploy.
+Verified: `git merge-base --is-ancestor helm/DD1b HEAD` gives ANCESTOR_OK. main (dd370f6) and DD3 commit 11a3309 are both ancestors. `git diff main HEAD -- lib/data.ts next.config.ts` changes exactly DD1b's four entries (mariann retitled "I drømmevæverens værksted" with the "Min far, kejseren" sentence, collage-bw→monument, vase-on-stool restored, cut-out-face→no-title-tufted-face) plus DD1b's redirects. That is the same change set as DD1b's own diff against its merge base.
+DD3 is intact on the merged tree: 38-homes shows 15 parts and the "All 15 parts are shown here" copy, red-and-green-moss has more-1/more-2, cat-doll has finished-1/2, and laundry-bags has finished-1..4 without "No finished photograph yet". proof.txt matches this: the old strings count 0 and the new paths are present.
+Gate: gate.txt shows TSC_OK, a green next build and BUILD_EXIT=0. I did not re-run it because npx is not on PATH in the reviewer shell. Redirects return 308 for collage-bw, cut-out-face and tufting-on-embroidered-background, and vase-on-stool returns 200. capture.log shows 0 console errors.
+Screens: I looked at mariann-390, laundry-bags-390, no-title-tufted-face-390 and monument-1280. All render with the right image and title, and the laundry-bags hero is the new finished photo. The cookie banner covers the lower fold in the captures; the copy below it is confirmed by the string counts.
+A11y: there is no a11y.md in this item. I accepted that because the merge adds no new UI, and both landed sides carry A11Y: PASS (_review/DD1b/a11y.md at HEAD and _review/DD3/a11y.md). The only TODOs (lib/data.ts 111-115) predate this item. Existing-material section present.
+Quality 8/10: a clean resolution with no scope creep and every DD1b fix visible on the merged result. Points off because the proof is local, not deployed, and the captures sit behind the cookie banner.

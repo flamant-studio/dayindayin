@@ -1,0 +1,114 @@
+[
+ {
+  "p": "/works/monument",
+  "vp": 390,
+  "banner": true,
+  "axe": [],
+  "own": []
+ },
+ {
+  "p": "/works/mariann",
+  "vp": 390,
+  "banner": true,
+  "axe": [],
+  "own": []
+ },
+ {
+  "p": "/works/no-title-tufted-face",
+  "vp": 390,
+  "banner": true,
+  "axe": [],
+  "own": []
+ },
+ {
+  "p": "/works/vase-on-stool",
+  "vp": 390,
+  "banner": true,
+  "axe": [],
+  "own": []
+ },
+ {
+  "p": "/works/monument",
+  "vp": 390,
+  "banner": false,
+  "axe": [],
+  "own": []
+ },
+ {
+  "p": "/works/mariann",
+  "vp": 390,
+  "banner": false,
+  "axe": [],
+  "own": []
+ },
+ {
+  "p": "/works/no-title-tufted-face",
+  "vp": 390,
+  "banner": false,
+  "axe": [],
+  "own": []
+ },
+ {
+  "p": "/works/vase-on-stool",
+  "vp": 390,
+  "banner": false,
+  "axe": [],
+  "own": []
+ },
+ {
+  "p": "/works/monument",
+  "vp": 1280,
+  "banner": true,
+  "axe": [],
+  "own": []
+ },
+ {
+  "p": "/works/mariann",
+  "vp": 1280,
+  "banner": true,
+  "axe": [],
+  "own": []
+ },
+ {
+  "p": "/works/no-title-tufted-face",
+  "vp": 1280,
+  "banner": true,
+  "axe": [],
+  "own": []
+ },
+ {
+  "p": "/works/vase-on-stool",
+  "vp": 1280,
+  "banner": true,
+  "axe": [],
+  "own": []
+ },
+ {
+  "p": "/works/monument",
+  "vp": 1280,
+  "banner": false,
+  "axe": [],
+  "own": []
+ },
+ {
+  "p": "/works/mariann",
+  "vp": 1280,
+  "banner": false,
+  "axe": [],
+  "own": []
+ },
+ {
+  "p": "/works/no-title-tufted-face",
+  "vp": 1280,
+  "banner": false,
+  "axe": [],
+  "own": []
+ },
+ {
+  "p": "/works/vase-on-stool",
+  "vp": 1280,
+  "banner": false,
+  "axe": [],
+  "own": []
+ }
+]

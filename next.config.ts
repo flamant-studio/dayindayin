@@ -153,11 +153,6 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/works/vase-on-stool",
-        destination: "/fine-art?view=grid&category=photography",
-        permanent: true,
-      },
-      {
         source: "/works/person-walking",
         destination: "/works/untitled-watercolour",
         permanent: true,
@@ -179,7 +174,17 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/works/tufting-on-embroidered-background",
-        destination: "/works/cut-out-face",
+        destination: "/works/no-title-tufted-face",
+        permanent: true,
+      },
+      {
+        source: "/works/cut-out-face",
+        destination: "/works/no-title-tufted-face",
+        permanent: true,
+      },
+      {
+        source: "/works/collage-bw",
+        destination: "/works/monument",
         permanent: true,
       },
       {
