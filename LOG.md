@@ -588,3 +588,5 @@ Verified: `npx tsc --noEmit` clean, `next build` succeeded (97 static work pages
 2026-10-26 18:29 · DD6 · PASS · 6 products archived, diff exactly 6 · _review/DD6/
 2026-10-26 18:29 · DD6 · DONE · (runner-set status; post-run check: merged helm/DD6 → main · _review/DD6/
 2026-10-27 08:45 · DD7 · PASS · 4 prints published, diff exactly 4; only A4 variant (6x8+A3 need Gelato) · _review/DD7/
+2026-11-30 23:01 · LAND-DD1b · PASS · DD1b merged; DD3 photos kept, gate green · _review/LAND-DD1b/
+2026-11-30 23:01 · LAND-DD1b · PASS, not merged · merge of helm/LAND-DD1b into main failed: error: The followi · _review/LAND-DD1b/

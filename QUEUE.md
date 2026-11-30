@@ -68,3 +68,11 @@ Fix: (1) Shopify Admin read: the 4 products exist, synced from Gelato, 3 sizes e
 DoD: _review/DD7/: before/after status list of all products (exactly 4 changes), 7-point table per product, live shop screenshots (1280 + 390) showing the 4 prints with sharp images; LOG.md line.
 Gate: the read-back diff shows exactly 4 changes; reviewer verdict.
 Endings: PASS / FAIL. Do not message Sebastian.
+
+## LAND-DD1b — land helm/DD1b on main (merge conflict in: lib/data.ts)
+Status: PASS, not merged merge of helm/LAND-DD1b into main failed: error: The following untracked working tree files would be overwritten by merge: — branch helm/LAND-DD1b + worktree left at .helm-wt/LAND-DD1b
+Size: S (about 30 min)
+Source: HELM lander 2026-11-30 22:57: helm/DD1b passed review but cannot be merged into main automatically (conflict in lib/data.ts). Filed automatically by dispatcher/land.sh (HELM-071); the original item stays "PASS, not merged" until its branch is an ancestor of main.
+Brief: Merge helm/DD1b into main. Resolve the conflicts keeping BOTH sides' intent: read the verdict of DD1b (_review/DD1b/) and of the item that changed the same files on main (git log main -- <file>). Re-record any baselines that the merge changes (only after the merged build shows both fixes), no new behaviour. Then run the project gate and have the reviewer check that every fix in DD1b's verdict is visible on main.
+DoD: helm/DD1b is an ancestor of main (git merge-base --is-ancestor); project gate green; _review/LAND-DD1b/ holds the conflict resolutions and proof from main; reviewer verdict.
+Gate: the project's gate command (CLAUDE.md)
