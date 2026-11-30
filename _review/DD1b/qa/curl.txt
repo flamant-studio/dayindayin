@@ -1,0 +1,11 @@
+== collage-bw
+HTTP/1.1 308 Permanent Redirect
+location: /works/monument
+== cut-out-face
+HTTP/1.1 308 Permanent Redirect
+location: /works/no-title-tufted-face
+== tufting-on-embroidered-background
+HTTP/1.1 308 Permanent Redirect
+location: /works/no-title-tufted-face
+== vase-on-stool
+HTTP/1.1 200 OK

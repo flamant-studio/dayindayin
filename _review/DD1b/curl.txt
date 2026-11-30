@@ -1,0 +1,12 @@
+/works/collage-bw
+HTTP/1.1 308 Permanent Redirect
+location: /works/monument
+
+/works/cut-out-face
+HTTP/1.1 308 Permanent Redirect
+location: /works/no-title-tufted-face
+
+/works/tufting-on-embroidered-background
+HTTP/1.1 308 Permanent Redirect
+location: /works/no-title-tufted-face
+
